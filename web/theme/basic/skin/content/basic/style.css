@@ -1,0 +1,214 @@
+@charset "utf-8";
+
+/* 내용관리 */
+#ctt {margin:10px 0;padding:20px;background:#fff}
+.ctt_admin {text-align:right}
+#ctt header h1 {position:absolute;font-size:0;line-height:0;overflow:hidden}
+#ctt_con {padding:10px 0;line-height:1.6em}
+#ctt_con img{height:auto; margin-right: 20px;max-width:100%;}
+.ctt_img {text-align:center}
+.basic h1{padding:15px; color: rgb(93, 93, 93); font-size: 18px; line-height: 2.0;}
+.basic {line-height:1.4;font-size:16px}
+
+.basic .b_tit2{padding-left:20px;background:url(./img/ti_icon2.jpg)no-repeat left;font-size:19px}
+.basic .s_tit2{padding-left:10px;background:url(./img/sm_icon2.jpg)no-repeat left 8px;}
+.basic .color_gr{color: #5a6d0b;margin-left:10px;}
+
+.bo_cate_ul {margin-bottom:10px;padding-left:1px;zoom:1}
+.bo_cate_ul:after {display:block;visibility:hidden;clear:both;content:""}
+.bo_cate_ul li {float:left;margin-bottom:-1px;}
+.bo_cate_ul a {display:block;position:relative;margin-left:-1px;padding:6px 0 5px;width:120px;border:1px solid #ddd;background:#f7f7f7;color:#888;text-align:center;letter-spacing:-0.1em;line-height:1.2em;cursor:pointer}
+.bo_cate_ul a:focus, .bo_cate_ul a:hover, .bo_cate_ul a:active {text-decoration:none;}
+.bo_cate_ul .bo_cate_on {z-index:2;border:1px solid #565e60;background:#fff;color:#565e60;font-weight:bold}
+
+
+/* 원장님인사말 */
+.greeting::after{clear:both; display:block; content:"";}
+.greeting .g_style {width:450px;}
+.greeting .g_style > p{color: rgb(113, 113, 113); line-height: 25px; font-size: 13px;}
+.greeting .gr_pic{float: left; height: 700px; width: 36%;}
+.greeting .name_right{float:right;}
+.greeting .gt_2{float: right; width: 58%;}
+
+/* 윤리강령 */
+.basic .interval > tbody > tr > td > span{margin-left:-30px;}
+
+/* 병원안내 */
+.basic .directions{margin-top:20px;}
+.vo {margin-top:20px;}
+
+/* 진료예약 */
+.basic .medical_inf > table > tbody > tr > td > span{line-height:25px;}
+
+/* 비급여진료비 */
+#rotate > .tab-wrap { margin-bottom: 20px; }
+#rotate .tab-content table { border-collapse: collapse; border: 1px solid #cdcdcd; width:960px;}
+#rotate .tab-content table th,
+#rotate .tab-content table td { border-bottom: 1px solid #cdcdcd; }
+#rotate .tab-content table > thead th { padding: 5px; border-right: 1px solid #cdcdcd; background-color: #f8f8f8; }
+#rotate .tab-content table td { border-right: 1px solid #cdcdcd; }
+#rotate .tab-content table tbody td { text-align: center; }
+#rotate .tab-content > div { display: none; }
+#rotate .tab-content > div.active { display: block; overflow:auto; }
+.active table{width:100%}
+#tab-box{display:flex;}
+#tab-box .on {background:#00ad99;}
+#tab-box li { width: 16%;  display:block; cursor:pointer; background:#005aab;;padding:5px 6px;border:2px solid #005aab;font-size:16px;font-weight:700;margin-right:7px; text-align: center; }
+#tab-box li a { color:rgb(255,255,255); }
+#tab-box li a:focus { outline: 2px dashed #000 !important; }
+
+#rotate > .tab1-wrap { margin-bottom: 20px; }
+#rotate .tab1-content table { border-collapse: collapse; border: 1px solid #cdcdcd; width:960px;}
+#rotate .tab1-content table th,
+#rotate .tab1-content table td { border-bottom: 1px solid #cdcdcd; }
+#rotate .tab1-content table > thead th { padding: 5px; border-right: 1px solid #cdcdcd; background-color: #f8f8f8; }
+#rotate .tab1-content table td { border-right: 1px solid #cdcdcd; }
+#rotate .tab1-content table tbody td { text-align: center; }
+#rotate .tab1-content > div { display: none; }
+#rotate .tab1-content > div.active { display: block; overflow:auto; }
+.active1 table{width:100%}
+#tab1-box{display:flex;}
+#tab1-box .on1 {background:#00ad99;}
+#tab1-box li { width: 16%;  display:block; cursor:pointer; background:#005aab;;padding:5px 6px;border:1px solid #005aab;color:rgb(255,255,255);font-size:16px;font-weight:700;margin-right:7px; text-align: center; }
+
+/* 장례식장 */
+.basic .t_center .tb01{text-align:center;}
+
+/* 외래진료안내 */
+.basic .center {text-align:center;}
+
+/* 재활의학과 */
+.tab { display: flex; }
+.tab a:focus { outline:2px dashed #000 !important }
+.tab .on{background:#00ad99;}
+.tab .on1{background:#00ad99;}
+.tab > div {width: 25%;display:block;cursor:pointer;background:#005aab;padding:5px 6px;border: 2px solid #005aab;color:rgb(255,255,255);font-size:16px;font-weight:700;margin-right:7px;text-align: center;}
+.tab > div > a{color:rgb(255,255,255);text-decoration:none;}
+.tab_content > div { display: none; }
+.tab_content > div.active { display: block; }
+.tab_content > div.active > h1{color:rgb(93,93,93);line-height:1.5;font-size:18px;}
+
+.tab1 { display: flex; }
+.tab1 .on{background:#00ad99;}
+.tab1 .on1{background:#00ad99;}
+.tab1 > div { width: 25%;  display:block; cursor:pointer; background:#005aab;;padding:5px 6px;border:1px solid #005aab;color:rgb(255,255,255);font-size:16px;font-weight:700;margin-right:7px; text-align: center; }
+.tab1 > div > a{color:rgb(255,255,255);text-decoration:none;}
+.tab1_content > div { display: none; }
+.tab1_content > div.active1 { display: block; }
+.tab1_content > div.active1 > h1{color:rgb(93,93,93);line-height:1.5;font-size:18px;}
+
+
+
+/* 개인정보처리방침 */
+.privacy_policy .title01 {display: block; font-size: 20px; color: #000; font-weight: bold; padding: 10px 0; border: #e5e5e5 6px solid; margin: 0 auto 30px; width: 50%; text-align: center; background: #f5f5f5;}
+.privacy_policy p {font-size: 14px; color: #666;}
+.privacy_policy .half {width:100%; border-top: #999 1px solid; margin-top: 10px;  margin: 10px 0; background: #dfeaf5;}
+.privacy_policy .half tbody {font-size: 12px; color: #333;}
+.privacy_policy .half td {border: 0; background: none; text-align: left;}
+.privacy_policy a {color: #444444; text-decoration: none;}
+.privacy_policy .co .tit_1 {font-size: 20px; color: #333; font-weight: bold; margin: 20px 0 10px;}
+.privacy_policy .co ul li {position: relative; font-size: 14px; color: #666; line-height: 20px; padding-left: 10px; list-style: none;}
+.privacy_policy .co .btn_link {text-align: right; font-size: 14px; color: #00f; font-weight: bold;}
+.privacy_policy licy .co ul {margin: 10px 0; list-style: none;}
+.privacy_po.co .btn_link a {color: #f00;}
+
+.privacy_policy1 .title01 {display: block; font-size: 20px; color: #000; font-weight: bold; padding: 10px 0; border: #e5e5e5 6px solid; margin: 0 auto 30px; width: 50%; text-align: center; background: #f5f5f5;}
+.privacy_policy1 p {font-size: 14px; color: #666;}
+.privacy_policy1 .half {width:100%; border-top: #999 1px solid; margin-top: 10px;  margin: 10px 0; background: #dfeaf5;}
+.privacy_policy1 .half tbody {font-size: 14px; color: #333;}
+.privacy_policy1 .half td {border: 0; background: none; text-align: left;}
+.privacy_policy1 a {color: #444444; text-decoration: none;}
+.privacy_policy1 .co .tit_1 {font-size: 15px; color: #333; font-weight: bold; margin: 20px 0 10px;}
+.privacy_policy1 .co ul li {position: relative; font-size: 14px; color: #666; line-height: 20px; padding-left: 10px; list-style: none;}
+.privacy_policy1 .co .btn_link {text-align: right; font-size: 14px; color: #00f; font-weight: bold;}
+.privacy_policy1 licy .co ul {margin: 10px 0; list-style: none;}
+.privacy_po1.co .btn_link a {color: #f00;}
+
+/*진료협력센터*/
+.basic .subcon {margin-bottom:40px}
+.basic .subcon .subcon_img {margin:20px 0}
+.basic .subcon .subcon_img img {width:100%}
+.basic .bar_tit {position: relative;font-size: 24px; font-weight: 500; text-align: left;  letter-spacing: -0.5px;margin-bottom:15px}
+.basic .bar_tit:before {position: absolute; top: -3px; left: 0; content: ""; width: 11px; height: 4px; background: #42a9e5;}
+.basic .bar_tit:after {position: absolute; top: -3px; left: 11px; content: ""; width: 11px; height: 4px; background: #0e51a4;}
+.basic .b_tit {padding-left:20px;background:url(./img/ti_icon.jpg)no-repeat left 8px;font-size:19px}
+.basic .s_tit {padding-left:10px;background:url(./img/sm_icon.jpg)no-repeat left 10px;}
+.basic ul {margin-bottom:20px}
+.basic ul li {font-size:16px;line-height:1.5;margin:5px 0}
+.box_info {background:#f7f8f9;border:1px solid #eee;padding:20px;margin-bottom:20px}
+.box_info p span {display:inline-block;margin-right:15px}
+.tb01 {width:100%;font-size:14px;border-top:3px solid #f49811;margin:20px 0;border-collapse: collapse;}
+.tb01 th {background:#f5f5f5;color: #535c25;padding:10px 0;border-right:2px solid #fff;}
+.tb01 th:last-child {border-right:0}
+.tb01 td {border-bottom:1px solid #f5f5f5;border-right:1px solid #f5f5f5;padding:10px}
+.tb01 td:last-child {border-right:0}
+.coment {font-size:14px}
+.stepby:after {display:block;content:"";clear:both}
+.stepby .step {width:40%;margin:20px 0;position:relative}
+.stepby .step:nth-child(1) {float:left}
+.stepby .step:nth-child(1):after {content:"";display:block;position:absolute;right:-35%;background:url(./img/credite_right.png)no-repeat;width:75px;height:75px;top: 50%; transform: translateY(-50%);}
+.stepby .step:nth-child(2) {float:right}
+.stepby .step dt {background: #00949d; color: #FFF; text-align: center; padding: 10px 0; font-weight: bold;}
+.stepby .step dd {border-width:0 1px 1px 1px;border-style:solid;border-color:#eee;padding:10px}
+
+
+/* 공공의료본부 */
+.b_list { border-top: 2px solid #333; padding-bottom: 30px;}
+.b_list li { padding: 5px 0; border-bottom: 1px solid #dbdbdb; padding-left: 20px; position: relative;}
+.b_list li::before { position: absolute; content: ""; width: 9px; height: 4px; background: #0e51a4; border-radius: 10px; top: 50%; left: 0; transform: translateY(-50%);}
+.b_list li a { font-size: 20px;}
+
+/* 의무기록사본 발급 */
+.medical_records .tb01 .back_g {background: #f5f5f5; text-align:center;}
+
+/* 반응형 */
+@media screen and (max-width: 810px) {
+	/* 비급여진료비 */
+	#tab-box li {font-size:13px;}
+	
+	/* 공공의료본부 */
+	.stepby {position:relative;}
+	.stepby .step {width:100%;margin:44px 0;position:static;}
+	.stepby .step:nth-child(1):after {content:"";display:block;position:absolute;background:url(./img/credite_under.png)no-repeat;width:75px;height:75px;top: 50%;left:50%; transform: translate(-50%,-50%);}
+	
+	/* 개인정보처리방침 */
+	.tab > div {width:50%;}
+}
+
+@media screen and (max-width: 700px) {
+	.basic .bar_tit{font-size:20px;}
+	.basic .b_tit {font-size:18px;}
+	
+	.basic table {font-size:13px;}
+	.basic ul li {font-size:15px;}
+	.basic .box_info{font-size:15px;}
+	
+	.container_wrap {padding: 0 10px;}
+	#ctt{margin:0;padding:0;}
+
+	/* 원장님인사말 */
+	.greeting{text-align:-webkit-center; position:relative;margin-bottom: 50px;}
+	.greeting .gr_pic{float:none; height:0; width:80%; margin-bottom:20px; height:auto; padding-top:40px;}
+	.greeting .name_right {float:none;}
+	.greeting .gt_2{width:100%;}
+	.greeting .gt_2 > p{font-size:15px;}
+	.greeting .gt_2 > p:first-child{position:absolute;top:0;left: 0;right: 0;}
+	
+	/* 병원안내 */
+	.directions > table {font-size:13px;}
+
+	/* 진료예약 */
+	.medical_inf {font-size:15px;}
+
+	/* 비급여진료비 */
+	#tab-box {justify-content: center; display:block;}
+	#tab-box li {font-size:15px; width:100%; margin-top:5px;}
+}
+
+@media screen and (max-width: 500px) {
+	.tab > div > a {font-size:14px;}
+}
+
+@media screen and (max-width: 450px) {
+	.tab > div > a {font-size:12px;}
+}

